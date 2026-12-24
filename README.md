@@ -18,7 +18,8 @@ agent-tools/
 
 | 目录 | npm 包名 | 启动命令 | 说明 |
 | --- | --- | --- | --- |
-| [hello-mcp](./hello-mcp) | `@oakzhong/hello-mcp` | `npx -y @oakzhong/hello-mcp` | 入门示例：`hello` 与 `text_stats` |
+| [hello-mcp](./hello-mcp) | `@oakzhong/hello-mcp` | `npx -y @oakzhong/hello-mcp` | stdio 入门示例：`hello` 与 `text_stats` |
+| [http-mcp](./http-mcp) | `@oakzhong/http-mcp` | `node http-mcp/dist/index.js` | URL（Streamable HTTP）方式，默认 `http://127.0.0.1:3000/mcp` |
 
 ## 开发与验证
 
