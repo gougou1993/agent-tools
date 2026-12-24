@@ -1,6 +1,6 @@
 {
   "name": "@oakzhong/hello-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A starter MCP tool server distributed via npx",
   "type": "module",
   "license": "MIT",
