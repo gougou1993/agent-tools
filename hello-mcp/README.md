@@ -1,11 +1,11 @@
-# @gougou1993/hello-mcp
+# @oakzhong/hello-mcp
 
 一个用 `npx` 启动的入门 MCP server（stdio 传输），用于验证 MCP 客户端接入并演示工具定义、参数校验与结构化输出。
 
 ## 直接使用
 
 ```bash
-npx -y @gougou1993/hello-mcp
+npx -y @oakzhong/hello-mcp
 ```
 
 服务端通过 stdin/stdout 说话，直接运行会安静等待 JSON-RPC 消息，属正常行为。
@@ -28,7 +28,7 @@ npx -y @gougou1993/hello-mcp
   "mcpServers": {
     "hello": {
       "command": "npx",
-      "args": ["-y", "@gougou1993/hello-mcp"]
+      "args": ["-y", "@oakzhong/hello-mcp"]
     }
   }
 }
@@ -44,7 +44,7 @@ DSH 的配置式 bundle 片段：
         serverName: hello
         transport: stdio
         command: npx
-        args: ['-y', '@gougou1993/hello-mcp']
+        args: ['-y', '@oakzhong/hello-mcp']
         failOnStartupError: true
 ```
 

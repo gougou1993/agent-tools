@@ -1,5 +1,5 @@
 {
-  "name": "@gougou1993/hello-mcp",
+  "name": "@oakzhong/hello-mcp",
   "version": "0.1.0",
   "description": "A starter MCP tool server distributed via npx",
   "type": "module",
